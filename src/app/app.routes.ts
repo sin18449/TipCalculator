@@ -1,9 +1,9 @@
 import { Routes } from '@angular/router';
-import { InputComponent } from './input/input.component';
-import { OutputComponent } from './output/output.component';
+import { Input } from './input/input';
+import { Output } from './output/output';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'input', pathMatch: 'full' }, // Default to input page
-  { path: 'input', component: InputComponent },
-  { path: 'output', component: OutputComponent },
+  { path: 'input', component: Input },
+  { path: 'output', component: Output },
 ];
