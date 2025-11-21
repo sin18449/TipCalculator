@@ -1,1 +1,36 @@
-<p>output works!</p>
+<div class="container">
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>Result</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="summary-list">
+        <div class="item">
+          <strong>Service Cost:</strong>
+          <span>{{ cost | currency }}</span>
+        </div>
+        <div class="item">
+          <strong>Service Quality:</strong>
+          <span>{{ quality | percent }}</span>
+        </div>
+        <div class="item">
+          <strong>Round Up Tip:</strong>
+          <span>{{ roundUp ? 'Yes' : 'No' }}</span>
+        </div>
+        <hr class="divider">
+        <div class="item result">
+          <strong>Tip Amount:</strong>
+          <span>{{ tipAmount | currency }}</span>
+        </div>
+        <div class="item result total">
+          <strong>Total Bill:</strong>
+          <span>{{ totalAmount | currency }}</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button mat-raised-button color="accent" (click)="goBack()">Start Over</button>
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>
